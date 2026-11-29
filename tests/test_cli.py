@@ -33,3 +33,14 @@ def test_cli_custom_request_does_not_mutate_samples(capsys,tmp_path):
     result=json.loads(capsys.readouterr().out)
     assert len(result['results'])==1
     assert settings.case_records()[0]['request']['top_k']>1
+
+
+def test_cli_plan_command(capsys,tmp_path):
+    from seatpair.settings import group_case_records
+    path=tmp_path/'batch.json'
+    path.write_text(json.dumps(group_case_records()[1]['request'],ensure_ascii=False),encoding='utf-8')
+    assert main(['plan',str(path)])==0
+    result=json.loads(capsys.readouterr().out)
+    assert result['status']=='部分候补'
+    assert result['recommended']+result['waitlisted']==3
+    assert result['waitlist'][0]['position']==1

@@ -6,6 +6,7 @@ from .seat_graph.service import retrieve
 from .companion_admission.service import assess,review_matrix
 from .sightline_balance.service import select,shortlist_tradeoffs,text_baseline
 from .seating_receipt.service import trace,evaluate_results
+from .group_booking.service import plan as build_plan
 from .settings import case_records,source_records
 
 
@@ -60,6 +61,10 @@ def replay(documents,events,cutoff=5):
         archive[doc['key']]=run_search(tryout,events).receipt()
     comparison=evaluate_results(archive,documents,cutoff)
     return comparison|dict(cutoff=cutoff,funnel_by_case={key:answer['audit']['counts'] for key,answer in archive.items()})
+
+
+def plan_batch(document,history):
+    return build_plan(document,history)
 
 
 def sample_case(key):

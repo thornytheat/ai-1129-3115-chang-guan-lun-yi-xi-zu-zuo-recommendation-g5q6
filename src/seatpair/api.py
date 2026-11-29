@@ -1,11 +1,11 @@
 from typing import Any, Literal
 
-from fastapi import FastAPI, HTTPException, Query, Request
+from fastapi import Body, FastAPI, HTTPException, Query, Request
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, ConfigDict, Field
 
-from .flow import replay, run_search, sample_case, sample_run
-from .settings import TITLE, ROLE, FORM, SCENARIO, case_records, source_records, WORKBENCH
+from .flow import replay, run_search, sample_case, sample_run, plan_batch
+from .settings import TITLE, ROLE, FORM, SCENARIO, case_records, group_case_records, source_records, WORKBENCH
 from .access_request.contracts import RequestError
 from .access_request.service import FIELD_RULES, describe_request, parse
 
@@ -40,6 +40,11 @@ def query_schema():
 @app.get('/api/v1/cases')
 def cases():
     return [{'key':row['key'],'label':row['label'],'request':row['request']} for row in case_records()]
+
+
+@app.get('/api/v1/group_booking/cases')
+def group_cases():
+    return [{'key':row['key'],'label':row['label'],'request':row['request']} for row in group_case_records()]
 
 
 @app.get('/api/v1/cases/{key}/result')
@@ -81,6 +86,12 @@ def ranking(body:SearchBody):
 @app.post('/api/v1/search')
 def search(body:SearchBody):
     return run_search(body.model_dump(by_alias=True),source_records()).receipt()
+
+
+@app.post('/api/v1/group_booking')
+@app.post('/api/v1/group_booking/plan')
+def group_booking(body:dict[str,Any]=Body(description='同场多组批次：as_of、groups[] 与可选 previous_holds[]')):
+    return plan_batch(body,source_records()).as_receipt()
 
 
 @app.get('/api/v1/evaluate')

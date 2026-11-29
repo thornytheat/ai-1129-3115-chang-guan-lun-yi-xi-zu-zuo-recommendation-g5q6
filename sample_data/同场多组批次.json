@@ -1,0 +1,44 @@
+[
+  {
+    "key": "shared-show",
+    "label": "同场两组共用库存",
+    "request": {
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "groups": [
+        {"group_id": "G1", "show": "河声19:30", "wheelchairs": 1, "companions": 2, "step_free": true, "max_price": 500, "max_gap": 2},
+        {"group_id": "G2", "show": "河声19:30", "wheelchairs": 2, "companions": 1, "step_free": true, "max_price": 650, "max_gap": 3}
+      ]
+    }
+  },
+  {
+    "key": "overflow",
+    "label": "可确认与候补混合",
+    "request": {
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "groups": [
+        {"group_id": "G1", "show": "河声19:30", "wheelchairs": 1, "companions": 2, "step_free": true, "max_price": 500, "max_gap": 2},
+        {"group_id": "G2", "show": "河声19:30", "wheelchairs": 2, "companions": 1, "step_free": true, "max_price": 650, "max_gap": 3},
+        {"group_id": "G3", "show": "河声19:30", "wheelchairs": 3, "companions": 3, "step_free": true, "max_price": 900, "max_gap": 3}
+      ]
+    }
+  },
+  {
+    "key": "keep-seat",
+    "label": "保留已留座组",
+    "request": {
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "groups": [
+        {"group_id": "G1", "show": "河声19:30", "wheelchairs": 1, "companions": 2, "step_free": true, "max_price": 500, "max_gap": 2},
+        {"group_id": "G2", "show": "河声19:30", "wheelchairs": 2, "companions": 1, "step_free": true, "max_price": 650, "max_gap": 3}
+      ],
+      "previous_holds": [
+        {"group_id": "G1", "entry_id": "R-2", "revision": 1,
+         "seats": [
+           {"show": "河声19:30", "row": "B", "number": 7, "kind": "W"},
+           {"show": "河声19:30", "row": "B", "number": 8, "kind": "C"},
+           {"show": "河声19:30", "row": "B", "number": 9, "kind": "C"}
+         ]}
+      ]
+    }
+  }
+]

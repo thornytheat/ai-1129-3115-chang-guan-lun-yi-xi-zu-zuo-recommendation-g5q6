@@ -18,11 +18,13 @@ docker compose exec -T app python -m seatpair.cli search primary
 docker compose exec -T app python -m seatpair.cli cases
 docker compose exec -T app python -m seatpair.cli search exception
 docker compose exec -T app python -m seatpair.cli evaluate --cutoff 5
+docker compose exec -T app python -m seatpair.cli plan 批次.json
 ```
 
 ## 输入和复核
 
 - 使用 `GET /api/v1/cases` 获取完整查询样例。将 `request` 对象发送到搜索接口，可修改业务条件进行复盘。
+- 同场多组使用 `POST /api/v1/group_booking`（或 `seatpair.cli plan`）合并落座：请求含 `as_of`、`groups[]` 与可选 `previous_holds[]`，返回每组可确认座组或候补位次。工作台首屏即该视图。
 - 若需使用新台账，将文件挂载到容器并执行 `python -m seatpair.cli inspect 请求.json --ledger 台账.json`。
 - `results` 是放行且位于截位内的候选。`alternatives` 保留同一排序中的截位外项。`rejections` 带裁决理由和证据。
 - [字段及计算](docs/SPEC.md) · [模块与边界测试](docs/DEPTH.md)
@@ -35,3 +37,4 @@ docker compose exec -T app python -m seatpair.cli evaluate --cutoff 5
 | `companion_admission` | `/api/v1/companion_admission` |
 | `sightline_balance` | `/api/v1/sightline_balance` |
 | `seating_receipt` | `/api/v1/seating_receipt` |
+| `group_booking` | `/api/v1/group_booking` |

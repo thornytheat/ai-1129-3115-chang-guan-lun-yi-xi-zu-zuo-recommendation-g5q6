@@ -33,6 +33,16 @@ def source_records(path=None):
     raise ValueError('导入业务记录应为数组')
 
 
+def group_case_records():
+    scenarios=read_json(named_ledger('同场多组批次.json'))
+    if not isinstance(scenarios,list):
+        raise ValueError('批次样例需为业务单据列表')
+    for scenario in scenarios:
+        if not isinstance(scenario,dict) or not isinstance(scenario.get('key'),str) or 'request' not in scenario:
+            raise ValueError('批次样例须含单号与请求')
+    return scenarios
+
+
 def case_records():
     scenarios=read_json(named_ledger('reference_requests.json'))
     if not isinstance(scenarios,list):

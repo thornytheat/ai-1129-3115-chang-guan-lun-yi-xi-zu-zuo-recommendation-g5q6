@@ -3,7 +3,7 @@ from contextlib import suppress
 import json
 import sys
 
-from .flow import run_search,replay,sample_case
+from .flow import run_search,replay,sample_case,plan_batch
 from .settings import TITLE,case_records,read_json,source_records
 from .access_request.contracts import RequestError
 
@@ -12,10 +12,14 @@ def setup():
     app=ArgumentParser(description=TITLE)
     modes=app.add_subparsers(required=True)
     modes.add_parser('cases',help='查询可回放单据').set_defaults(action=forms)
-    batch=modes.add_parser('evaluate',help='逐单评估业务相关性')
-    batch.add_argument('--cutoff',default=5,type=int)
-    batch.add_argument('--ledger')
-    batch.set_defaults(action=benchmark)
+    evaluation=modes.add_parser('evaluate',help='逐单评估业务相关性')
+    evaluation.add_argument('--cutoff',default=5,type=int)
+    evaluation.add_argument('--ledger')
+    evaluation.set_defaults(action=benchmark)
+    batch_plan=modes.add_parser('plan',help='同场多组的组座推荐与候补')
+    batch_plan.add_argument('request')
+    batch_plan.add_argument('--ledger')
+    batch_plan.set_defaults(action=plan_groups)
     for name,action in [('search',preset),('inspect',external)]:
         search=modes.add_parser(name)
         if action is preset:
@@ -34,6 +38,10 @@ def forms(_):
 
 def benchmark(options):
     return replay(case_records(),source_records(options.ledger),cutoff=options.cutoff)
+
+
+def plan_groups(options):
+    return plan_batch(read_json(options.request),source_records(options.ledger)).as_receipt()
 
 
 def preset(options):
