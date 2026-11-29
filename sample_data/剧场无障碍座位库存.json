@@ -1,0 +1,517 @@
+[
+  {
+    "id": "R-2",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "池座中段 · B 排",
+    "index_text": "小剧场 晚场 轮椅 池座",
+    "group": "池座",
+    "facts": {
+      "show": "河声19:30",
+      "row": "B",
+      "seats": [
+        [
+          7,
+          "W"
+        ],
+        [
+          8,
+          "C"
+        ],
+        [
+          9,
+          "C"
+        ],
+        [
+          10,
+          "C"
+        ]
+      ],
+      "step_free": true,
+      "price": 135,
+      "sight": 0.92,
+      "blocked": [],
+      "section": "池座"
+    }
+  },
+  {
+    "id": "R-8",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "后区中段 · F 排",
+    "index_text": "小剧场 晚场 轮椅 后区",
+    "group": "后区",
+    "facts": {
+      "show": "河声19:30",
+      "row": "F",
+      "seats": [
+        [
+          9,
+          "W"
+        ],
+        [
+          10,
+          "C"
+        ],
+        [
+          11,
+          "C"
+        ],
+        [
+          13,
+          "C"
+        ]
+      ],
+      "step_free": true,
+      "price": 112,
+      "sight": 0.82,
+      "blocked": [],
+      "section": "后区"
+    }
+  },
+  {
+    "id": "R-14",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "后区双轮椅台 · G 排",
+    "index_text": "小剧场 晚场 轮椅 后区",
+    "group": "后区",
+    "facts": {
+      "show": "河声19:30",
+      "row": "G",
+      "seats": [
+        [
+          1,
+          "W"
+        ],
+        [
+          2,
+          "C"
+        ],
+        [
+          3,
+          "W"
+        ],
+        [
+          4,
+          "C"
+        ],
+        [
+          5,
+          "C"
+        ]
+      ],
+      "step_free": true,
+      "price": 135,
+      "sight": 0.77,
+      "blocked": [],
+      "section": "后区"
+    }
+  },
+  {
+    "id": "R-19",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "侧厢前段 · C 排",
+    "index_text": "小剧场 晚场 轮椅 侧厢",
+    "group": "侧厢",
+    "facts": {
+      "show": "河声19:30",
+      "row": "C",
+      "seats": [
+        [
+          3,
+          "W"
+        ],
+        [
+          4,
+          "C"
+        ],
+        [
+          5,
+          "C"
+        ]
+      ],
+      "step_free": false,
+      "price": 96,
+      "sight": 0.75,
+      "blocked": [],
+      "section": "侧厢"
+    }
+  },
+  {
+    "id": "R-23",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "池座临时保留 · D 排",
+    "index_text": "小剧场 晚场 轮椅 池座",
+    "group": "池座",
+    "facts": {
+      "show": "河声19:30",
+      "row": "D",
+      "seats": [
+        [
+          4,
+          "W"
+        ],
+        [
+          5,
+          "C"
+        ],
+        [
+          6,
+          "C"
+        ]
+      ],
+      "step_free": true,
+      "price": 130,
+      "sight": 0.9,
+      "blocked": [
+        5
+      ],
+      "section": "池座"
+    }
+  },
+  {
+    "id": "R-30",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "开幕特邀 · A 排",
+    "index_text": "小剧场 晚场 轮椅 池座",
+    "group": "池座",
+    "facts": {
+      "show": "河声19:30",
+      "row": "A",
+      "seats": [
+        [
+          5,
+          "W"
+        ],
+        [
+          6,
+          "C"
+        ],
+        [
+          7,
+          "C"
+        ]
+      ],
+      "step_free": true,
+      "price": 218,
+      "sight": 0.98,
+      "blocked": [],
+      "section": "池座"
+    }
+  },
+  {
+    "id": "R-41",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "楼座边区 · L 排",
+    "index_text": "小剧场 晚场 轮椅 楼座",
+    "group": "楼座",
+    "facts": {
+      "show": "河声19:30",
+      "row": "L",
+      "seats": [
+        [
+          8,
+          "W"
+        ],
+        [
+          11,
+          "C"
+        ],
+        [
+          14,
+          "C"
+        ]
+      ],
+      "step_free": true,
+      "price": 85,
+      "sight": 0.7,
+      "blocked": [],
+      "section": "楼座"
+    }
+  },
+  {
+    "id": "R-51",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "日场空位 · E 排",
+    "index_text": "小剧场 日场 轮椅 池座",
+    "group": "池座",
+    "facts": {
+      "show": "河声14:00",
+      "row": "E",
+      "seats": [
+        [
+          3,
+          "W"
+        ],
+        [
+          4,
+          "C"
+        ],
+        [
+          5,
+          "C"
+        ]
+      ],
+      "step_free": true,
+      "price": 99,
+      "sight": 0.94,
+      "blocked": [],
+      "section": "池座"
+    }
+  },
+  {
+    "id": "R-2",
+    "revision": 2,
+    "published_at": "2026-11-29T13:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "池座中段 · B 排 · 午后修订",
+    "index_text": "小剧场 晚场 轮椅 池座",
+    "group": "池座",
+    "facts": {
+      "show": "河声19:30",
+      "row": "B",
+      "seats": [
+        [
+          7,
+          "W"
+        ],
+        [
+          8,
+          "C"
+        ],
+        [
+          9,
+          "C"
+        ],
+        [
+          10,
+          "C"
+        ]
+      ],
+      "step_free": true,
+      "price": 135,
+      "sight": 0.92,
+      "blocked": [],
+      "section": "池座"
+    },
+    "future_fixture": true
+  },
+  {
+    "id": "R-2-REVIEW",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "池座中段 · B 排",
+    "index_text": "小剧场 晚场 轮椅 池座",
+    "group": "池座",
+    "facts": {
+      "show": null,
+      "row": "B",
+      "seats": [
+        [
+          7,
+          "W"
+        ],
+        [
+          8,
+          "C"
+        ],
+        [
+          9,
+          "C"
+        ],
+        [
+          10,
+          "C"
+        ]
+      ],
+      "step_free": true,
+      "price": 135,
+      "sight": 0.92,
+      "blocked": [],
+      "section": "池座"
+    }
+  },
+  {
+    "id": "R-2-CONFLICT",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "池座中段 · B 排",
+    "index_text": "小剧场 晚场 轮椅 池座",
+    "group": "池座",
+    "facts": {
+      "show": "河声19:30",
+      "row": "B",
+      "seats": [
+        [
+          7,
+          "W"
+        ],
+        [
+          8,
+          "C"
+        ],
+        [
+          9,
+          "C"
+        ],
+        [
+          10,
+          "C"
+        ]
+      ],
+      "step_free": true,
+      "price": 135,
+      "sight": 0.92,
+      "blocked": [],
+      "section": "池座"
+    }
+  },
+  {
+    "id": "R-2-CONFLICT",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "池座中段 · B 排 · 冲突回执",
+    "index_text": "小剧场 晚场 轮椅 池座",
+    "group": "池座",
+    "facts": {
+      "show": "河声19:30",
+      "row": "B",
+      "seats": [
+        [
+          7,
+          "W"
+        ],
+        [
+          8,
+          "C"
+        ],
+        [
+          9,
+          "C"
+        ],
+        [
+          10,
+          "C"
+        ]
+      ],
+      "step_free": true,
+      "price": 135,
+      "sight": 0.92,
+      "blocked": [],
+      "section": "池座"
+    }
+  },
+  {
+    "id": "R-2",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "池座中段 · B 排",
+    "index_text": "小剧场 晚场 轮椅 池座",
+    "group": "池座",
+    "facts": {
+      "show": "河声19:30",
+      "row": "B",
+      "seats": [
+        [
+          7,
+          "W"
+        ],
+        [
+          8,
+          "C"
+        ],
+        [
+          9,
+          "C"
+        ],
+        [
+          10,
+          "C"
+        ]
+      ],
+      "step_free": true,
+      "price": 135,
+      "sight": 0.92,
+      "blocked": [],
+      "section": "池座"
+    }
+  },
+  {
+    "id": "R-51",
+    "revision": 1,
+    "published_at": "2026-10-21T09:00:00+08:00",
+    "effective_from": "2026-10-21T09:00:00+08:00",
+    "effective_to": "2026-11-20T08:00:00+08:00",
+    "status": "live",
+    "title": "日场空位 · E 排 · 初次登记",
+    "index_text": "小剧场 日场 轮椅 池座",
+    "group": "池座",
+    "facts": {
+      "show": "河声14:00",
+      "row": "E",
+      "seats": [
+        [
+          3,
+          "W"
+        ],
+        [
+          4,
+          "C"
+        ],
+        [
+          5,
+          "C"
+        ]
+      ],
+      "step_free": true,
+      "price": 99,
+      "sight": 0.94,
+      "blocked": [],
+      "section": "池座"
+    }
+  }
+]

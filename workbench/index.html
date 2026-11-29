@@ -1,0 +1,6 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>场馆轮椅席组座推荐</title><link href="/assets/theme.css" rel="stylesheet"><script src="/assets/domain.js" defer></script><script src="/assets/interaction.js" defer></script></head>
+<body><header><nav aria-label="场馆票台"><a href="#front">河声剧场 / 票台</a><a href="#seats">排座图</a><a href="#check">安排证据</a></nav><div id="front" class="title"><h1>场馆轮椅席组座推荐</h1><section class="kpis" id="metrics" aria-label="座区统计"></section></div></header>
+<main><form id="form"><label>组座单<select id="case"></select></label><label>场次关键字<input id="query" name="query"></label><button id="run" type="submit">计算组座</button><details><summary>编辑席数和预算</summary><div id="inputs" class="inputs"></div></details></form>
+<section class="panel stage" id="seats"><h2>可分配座组</h2><div class="legend"><b>轮</b> 轮椅席 <b>陪</b> 陪同席 <b>·</b> 该组未用</div><div id="timeline"></div></section>
+<div class="orders"><section class="panel"><h2>按组座质量排序</h2><div id="results"></div><details><summary>不符合的座区</summary><div id="rejections"></div></details></section><aside class="panel" id="check"><h2>组座证据</h2><div id="evidence"></div></aside></div>
+<footer><span id="status" role="status">正在核对场次库存</span><code id="stamp"></code><button id="download" disabled>下载席位安排</button></footer></main></body></html>

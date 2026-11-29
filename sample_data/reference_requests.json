@@ -1,0 +1,62 @@
+[
+  {
+    "key": "primary",
+    "label": "成人一轮两陪",
+    "judgments": {
+      "R-2": 3,
+      "R-8": 2,
+      "R-14": 1
+    },
+    "request": {
+      "text": "小剧场 晚场 轮椅",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "show": "河声19:30",
+        "wheelchairs": 1,
+        "companions": 2,
+        "step_free": true,
+        "max_price": 500,
+        "max_gap": 2
+      }
+    }
+  },
+  {
+    "key": "secondary",
+    "label": "双轮同行",
+    "judgments": {
+      "R-14": 3
+    },
+    "request": {
+      "text": "小剧场 晚场 轮椅",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "show": "河声19:30",
+        "wheelchairs": 2,
+        "companions": 1,
+        "step_free": true,
+        "max_price": 650,
+        "max_gap": 3
+      }
+    }
+  },
+  {
+    "key": "exception",
+    "label": "无法完整组座",
+    "judgments": {},
+    "request": {
+      "text": "小剧场 晚场 轮椅",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "show": "河声19:30",
+        "wheelchairs": 2,
+        "companions": 4,
+        "step_free": true,
+        "max_price": 850,
+        "max_gap": 2
+      }
+    }
+  }
+]
